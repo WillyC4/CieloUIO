@@ -36,7 +36,7 @@ modelo, df_m, df_h = load_assets()
 
 # --- SIDEBAR ---
 render_lucide_icon() # Llamada al icono adaptativo
-st.sidebar.title("Consultoría AI")
+st.sidebar.title("Cielo UIO")
 st.sidebar.markdown("---")
 
 estaciones_lista = sorted(df_h['ESTACION'].unique())
