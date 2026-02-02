@@ -1,0 +1,19 @@
+# Entornos Virtuales
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# Notebooks y temporales
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs de Streamlit
+.streamlit/
